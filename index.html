@@ -12,9 +12,9 @@
         <h1>Foaud</h1>
         <nav>
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li id="home-link"><a href="index.html">Home</a></li>
+                <li id="about-link"><a href="about.html">About</a></li>
+                <li id="contact-link"><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -23,6 +23,13 @@
             <h2>Home Page</h2>
             <p>This is a simple Progressive Web App (PWA) built with HTML, CSS, and JavaScript.</p>
             <img src="images/icons/one.png" alt="Icon 1" width="600">
+        </section>
+        <section>
+            <h2>Posts</h2>
+            <div id="posts"></div>
+            <div id="offline-message" style="display:none; color: #fff; background: #e74c3c; padding: 1em; border-radius: 8px; margin: 1em 0;">
+                <strong>Connection lost!</strong> You are offline. Showing cached data if available.
+            </div>
         </section>
     </main>
     <footer>
